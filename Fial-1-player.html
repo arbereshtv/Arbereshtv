@@ -100,7 +100,7 @@ h1 .li,h1 .le{font-family:"Nunito Sans",sans-serif;font-size:.42em}h1 .li:first-
     <label data-t="topics"></label>
     <div class="seg wrap" id="cats"><button data-c="animals" aria-pressed="true" data-t="animals"></button><button data-c="people" aria-pressed="true" data-t="people"></button><button data-c="body" aria-pressed="true" data-t="body"></button><button data-c="food" aria-pressed="true" data-t="food"></button><button data-c="things" aria-pressed="true" data-t="things"></button><button data-c="places" aria-pressed="true" data-t="places"></button><button data-c="colours" aria-pressed="true" data-t="colours"></button><button data-c="feelings" aria-pressed="true" data-t="feelings"></button><button data-c="verbs" aria-pressed="true" data-t="verbs"></button><button data-c="pronouns" aria-pressed="true" data-t="pronouns"></button><button data-c="numbers" aria-pressed="true" data-t="numbers"></button></div>
     <label data-t="level"></label>
-    <div class="seg" id="level"><button data-l="0" aria-pressed="false" data-t="lv0"></button><button data-l="1" aria-pressed="true" data-t="lv1"></button><button data-l="2" aria-pressed="false" data-t="lv2"></button><button data-l="3" aria-pressed="false" data-t="lv3"></button><button data-l="5" aria-pressed="false" data-t="lv5"></button></div>
+    <div class="seg" id="level"><button data-l="0" aria-pressed="false" data-t="lv0"></button><button data-l="1" aria-pressed="true" data-t="lv1"></button><button data-l="2" aria-pressed="false" data-t="lv2"></button><button data-l="3" aria-pressed="false" data-t="lv3"></button><button data-l="5" aria-pressed="false" data-t="lv5"></button><button data-l="6" aria-pressed="false" data-t="lv6"></button></div>
     <label data-t="stage" id="stagel"></label>
     <div class="seg wrap" id="stages"></div>
     <button class="go" id="start" disabled data-t="loading"></button>
@@ -194,12 +194,12 @@ h1 .li,h1 .le{font-family:"Nunito Sans",sans-serif;font-size:.42em}h1 .li:first-
 
 <div id="party" aria-hidden="true"></div>
 <script src="fial-cards-1.js?v=03fbdffd"></script>
-<script src="fial-cards-2.js?v=a17d8c3c"></script>
-<script src="fial-cards-3.js?v=c9b1721c"></script>
+<script src="fial-cards-2.js?v=311c64c7"></script>
+<script src="fial-cards-3.js?v=5884875d"></script>
 <script src="fial-cards-4.js?v=9aca1ac7"></script>
 <script>window.FIAL_CARDS = [].concat(...(window.FIAL_PARTS || []));</script>
 <script>
-const T = {"howto": ["", "Come si gioca", "How to play"], "i1": ["", "Guarda l'immagine.", "Look at the picture."], "i2": ["", "Di' la parola ad alta voce in arbëresh, anche se non sei sicuro.", "Say the word out loud in Arbëresh, even if you're not sure."], "i3": ["", "Gira la carta e controlla la risposta. Ci sono anche l'italiano e l'inglese.", "Flip the card and check the answer. The Italian and English are there too."], "i4": ["", "Hai sbagliato? Di' la parola giusta ad alta voce tre volte.", "Got it wrong? Say the right word out loud three times."], "i4b": ["", "Ogni errore ti aiuta a impararla.", "Every mistake helps you learn it."], "i5": ["", "Tocca ✓ Giusto o ✗ Sbagliato, e sii onesto!", "Tap ✓ Correct or ✗ Wrong, and be honest!"], "go": ["", "Giochiamo!", "Let's play!"], "title": ["", "Fial: indovina la parola!", "Fial: guess the word!"], "desc1": ["", "Parole arbëresh · Gioca da solo. Si comincia con 20 carte, poi 30, 40… Le carte sbagliate tornano 3 carte dopo. Per andare avanti ti serve il 90%. Al Livello 2 hai 5 secondi per carta. Il Livello 0 è un ripasso senza punti.", "Arbëresh words · Play on your own. You start with 20 cards, then 30, 40… Cards you miss come back 3 cards later. You need 90% to move on. Level 2 gives you 5 seconds per card. Level 0 is revision with no score."], "desc2": ["", "Parole arbëresh · Uno o due giocatori · Al Livello 2 hai 5 secondi per carta · Livello 0: ripasso senza punti", "Arbëresh words · One or two players · Level 2 gives you 5 seconds per card · Level 0: revision, no score"], "players": ["", "Giocatori", "Players"], "np1": ["", "1 giocatore", "1 player"], "np2": ["", "2 giocatori", "2 players"], "pl1": ["", "Giocatore 1", "Player 1"], "pl2": ["", "Giocatore 2", "Player 2"], "topics": ["", "Argomenti", "Topics"], "animals": ["", "Animali", "Animals"], "people": ["", "Persone", "People"], "body": ["", "Corpo", "Body"], "food": ["", "Cibo", "Food"], "things": ["", "Cose", "Things"], "places": ["", "Luoghi", "Places"], "colours": ["", "Colori", "Colours"], "feelings": ["", "Emozioni", "Feelings"], "verbs": ["", "Verbi", "Verbs"], "pronouns": ["", "Pronomi", "Pronouns"], "numbers": ["", "Numeri", "Numbers"], "level": ["", "Livello", "Level"], "lv1": ["", "Livello 1", "Level 1"], "lv2": ["", "Livello 2 · 5 secondi", "Level 2 · 5 seconds"], "lv3": ["", "Livello 4 · Jam", "Level 4 · Jam (to be)"], "lv5": ["", "Livello 5 · Numeri", "Level 5 · Numbers"], "sok": ["", "✓ Giusto", "✓ Right"], "sno": ["", "✗ Sbagliato", "✗ Wrong"], "selfres": ["", "Hai detto bene {0} su {1}!", "You said {0} out of {1} right!"], "listen": ["", "Ascolta e controlla: l'hai detto bene?", "Listen and check: did you say it right?"], "nq1": ["", "Che numero è? Dillo in arbëresh", "What number is it? Say it in Arbëresh"], "nq2": ["", "Sa jan? Quanti sono? Dillo in arbëresh", "Sa jan? How many are there? Say it in Arbëresh"], "cards": ["", "Carte", "Cards"], "all": ["", "Tutte", "All"], "loading": ["", "Caricamento…", "Loading…"], "start": ["", "Inizia", "Start"], "loadfail": ["", "Impossibile caricare le carte", "Could not load the cards"], "hint": ["", "Dillo ad alta voce in arbëresh, poi tocca per girare", "Say it out loud in Arbëresh, then tap to flip"], "q": ["", "L'hai indovinata?", "Did you get it?"], "flip": ["", "Gira", "Flip"], "yes": ["", "✓ Giusto", "✓ Correct"], "no": ["", "✗ Sbagliato", "✗ Wrong"], "cont": ["", "Continua ▸", "Continue ▸"], "slow": ["", "Troppo lento!", "Too slow!"], "next": ["", "Troppo lento! Avanti ▸", "Too slow! Next ▸"], "say3": ["", "Dillo 3 volte:", "Say it 3 times:"], "bravu": ["BRAVU! ✓", "Bravo!", "Well done!"], "bravusub": ["", "Bravo!", "Well done!"], "zgsub": ["", "Sbagliato!", "Wrong!"], "yourturn": ["", "Tocca a te", "Your turn"], "toast": ["", "{0}%: non ancora il 90%! Ecco un altro giro, con i tuoi errori mescolati.", "{0}%: not yet 90%! Here's another round, with your mistakes mixed in."], "perfect100": ["", "Perfetto! 100%", "Perfect! 100%"], "didit": ["", "Ce l'hai fatta! {0}%", "You did it! {0}%"], "rightof": ["", "Risposte giuste (su {0} tentativi)", "Right answers (out of {0} tries)"], "learnt": ["", "Parole che hai imparato oggi:", "Words you learnt today:"], "topractise": ["", "Da ripassare:", "To practise:"], "lvl2": ["", "Prova il Livello 2 · 5 secondi ⏱", "Try Level 2 · 5 seconds ⏱"], "again": ["", "Cambia argomenti o livello", "Change topics or level"], "perfect": ["", "Perfetto!", "Perfect!"], "welldone": ["", "Bravo!", "Well done!"], "keepgoing": ["", "Continua così!", "Keep going!"], "draw": ["", "Pareggio!", "A draw!"], "wins": ["", "Vince {0}!", "{0} wins!"], "lv0": ["", "Livello 0 · Ripasso", "Level 0 · Revision"], "prev": ["", "◂ Indietro", "◂ Back"], "nextr": ["", "Avanti ▸", "Next ▸"], "rev": ["", "Ripeti la parola ad alta voce", "Say the word out loud"], "revdone": ["Sose!", "Hai finito!", "You finished!"], "stage": ["LIVELLU", "", ""], "stagen": ["", "Tappa {0} · {1} carte", "Stage {0} · {1} cards"], "passed": ["Sose!", "Hai finito il livello {0}! {1}%", "You finished level {0}! {1}%"], "unlocked": ["", "Hai sbloccato il livello {0}: {1} carte!", "You've unlocked level {0}: {1} cards!"], "alldone": ["", "Hai finito tutti i livelli di questi argomenti!", "You've finished every level for these topics!"], "notyet": ["", "{0}%: ti serve il 90% per passare. Riprova!", "{0}%: you need 90% to move on. Try again!"], "nextstage": ["", "Prossimo livello ▸", "Next level ▸"], "retry": ["PAMETA", "Riprova il livello", "Try the level again"]};
+const T = {"howto": ["", "Come si gioca", "How to play"], "i1": ["", "Guarda l'immagine.", "Look at the picture."], "i2": ["", "Di' la parola ad alta voce in arbëresh, anche se non sei sicuro.", "Say the word out loud in Arbëresh, even if you're not sure."], "i3": ["", "Gira la carta e controlla la risposta. Ci sono anche l'italiano e l'inglese.", "Flip the card and check the answer. The Italian and English are there too."], "i4": ["", "Hai sbagliato? Di' la parola giusta ad alta voce tre volte.", "Got it wrong? Say the right word out loud three times."], "i4b": ["", "Ogni errore ti aiuta a impararla.", "Every mistake helps you learn it."], "i5": ["", "Tocca ✓ Giusto o ✗ Sbagliato, e sii onesto!", "Tap ✓ Correct or ✗ Wrong, and be honest!"], "go": ["", "Giochiamo!", "Let's play!"], "title": ["", "Fial: indovina la parola!", "Fial: guess the word!"], "desc1": ["", "Parole arbëresh · Gioca da solo. Si comincia con 20 carte, poi 30, 40… Le carte sbagliate tornano 3 carte dopo. Per andare avanti ti serve il 90%. Al LIVELLU 2 hai 5 secondi per carta. Il LIVELLU 0 è un ripasso senza punti. Il LIVELLU 6 ripassa il corpo, dalla testa ai piedi.", "Arbëresh words · Play on your own. You start with 20 cards, then 30, 40… Cards you miss come back 3 cards later. You need 90% to move on. LIVELLU 2 gives you 5 seconds per card. LIVELLU 0 is revision with no score. LIVELLU 6 goes over the body, from head to foot."], "desc2": ["", "Parole arbëresh · Uno o due giocatori · Al LIVELLU 2 hai 5 secondi per carta · LIVELLU 0: ripasso senza punti", "Arbëresh words · One or two players · LIVELLU 2 gives you 5 seconds per card · LIVELLU 0: revision, no score"], "players": ["", "Giocatori", "Players"], "np1": ["", "1 giocatore", "1 player"], "np2": ["", "2 giocatori", "2 players"], "pl1": ["", "Giocatore 1", "Player 1"], "pl2": ["", "Giocatore 2", "Player 2"], "topics": ["", "Argomenti", "Topics"], "animals": ["", "Animali", "Animals"], "people": ["", "Persone", "People"], "body": ["", "Corpo", "Body"], "food": ["", "Cibo", "Food"], "things": ["", "Cose", "Things"], "places": ["", "Luoghi", "Places"], "colours": ["", "Colori", "Colours"], "feelings": ["", "Emozioni", "Feelings"], "verbs": ["", "Verbi", "Verbs"], "pronouns": ["", "Pronomi", "Pronouns"], "numbers": ["", "Numeri", "Numbers"], "level": ["LIVELLU", "", ""], "lv1": ["LIVELLU 1", "", ""], "lv2": ["LIVELLU 2", "5 secondi", "5 seconds"], "lv3": ["LIVELLU 4", "Jam", "Jam (to be)"], "lv5": ["LIVELLU 5", "Numeri", "Numbers"], "sok": ["", "✓ Giusto", "✓ Right"], "sno": ["", "✗ Sbagliato", "✗ Wrong"], "selfres": ["", "Hai detto bene {0} su {1}!", "You said {0} out of {1} right!"], "listen": ["", "Ascolta e controlla: l'hai detto bene?", "Listen and check: did you say it right?"], "nq1": ["", "Che numero è? Dillo in arbëresh", "What number is it? Say it in Arbëresh"], "nq2": ["", "Sa jan? Quanti sono? Dillo in arbëresh", "Sa jan? How many are there? Say it in Arbëresh"], "cards": ["", "Carte", "Cards"], "all": ["", "Tutte", "All"], "loading": ["", "Caricamento…", "Loading…"], "start": ["", "Inizia", "Start"], "loadfail": ["", "Impossibile caricare le carte", "Could not load the cards"], "hint": ["", "Dillo ad alta voce in arbëresh, poi tocca per girare", "Say it out loud in Arbëresh, then tap to flip"], "q": ["", "L'hai indovinata?", "Did you get it?"], "flip": ["", "Gira", "Flip"], "yes": ["", "✓ Giusto", "✓ Correct"], "no": ["", "✗ Sbagliato", "✗ Wrong"], "cont": ["", "Continua ▸", "Continue ▸"], "slow": ["", "Troppo lento!", "Too slow!"], "next": ["", "Troppo lento! Avanti ▸", "Too slow! Next ▸"], "say3": ["", "Dillo 3 volte:", "Say it 3 times:"], "bravu": ["BRAVU! ✓", "Bravo!", "Well done!"], "bravusub": ["", "Bravo!", "Well done!"], "zgsub": ["", "Sbagliato!", "Wrong!"], "yourturn": ["", "Tocca a te", "Your turn"], "toast": ["", "{0}%: non ancora il 90%! Ecco un altro giro, con i tuoi errori mescolati.", "{0}%: not yet 90%! Here's another round, with your mistakes mixed in."], "perfect100": ["", "Perfetto! 100%", "Perfect! 100%"], "didit": ["", "Ce l'hai fatta! {0}%", "You did it! {0}%"], "rightof": ["", "Risposte giuste (su {0} tentativi)", "Right answers (out of {0} tries)"], "learnt": ["", "Parole che hai imparato oggi:", "Words you learnt today:"], "topractise": ["", "Da ripassare:", "To practise:"], "lvl2": ["", "Prova il Livello 2 · 5 secondi ⏱", "Try Level 2 · 5 seconds ⏱"], "again": ["", "Cambia argomenti o livello", "Change topics or level"], "perfect": ["", "Perfetto!", "Perfect!"], "welldone": ["", "Bravo!", "Well done!"], "keepgoing": ["", "Continua così!", "Keep going!"], "draw": ["", "Pareggio!", "A draw!"], "wins": ["", "Vince {0}!", "{0} wins!"], "lv0": ["LIVELLU 0", "Ripasso", "Revision"], "prev": ["", "◂ Indietro", "◂ Back"], "nextr": ["", "Avanti ▸", "Next ▸"], "rev": ["", "Ripeti la parola ad alta voce", "Say the word out loud"], "revdone": ["Sose!", "Hai finito!", "You finished!"], "stage": ["LIVELLU", "", ""], "stagen": ["", "Tappa {0} · {1} carte", "Stage {0} · {1} cards"], "passed": ["Sose!", "Hai finito il livello {0}! {1}%", "You finished level {0}! {1}%"], "unlocked": ["", "Hai sbloccato il livello {0}: {1} carte!", "You've unlocked level {0}: {1} cards!"], "alldone": ["", "Hai finito tutti i livelli di questi argomenti!", "You've finished every level for these topics!"], "notyet": ["", "{0}%: ti serve il 90% per passare. Riprova!", "{0}%: you need 90% to move on. Try again!"], "nextstage": ["", "Prossimo livello ▸", "Next level ▸"], "retry": ["PAMETA", "Riprova il livello", "Try the level again"], "lv6": ["LIVELLU 6", "Kurmi · Il corpo", "The body"], "bq": ["", "Che parte del corpo è? Dilla in arbëresh", "Which part of the body is it? Say it in Arbëresh"]};
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fill = (s, v) => s.replace(/\{(\d)\}/g, (_, i) => v[i]);
 function H(k, ...v) { const [a, i, e] = T[k]; return (a ? `<span class="la">${fill(a, v)}</span>` : '') + `<span class="li">${fill(i, v)}</span><span class="le">${fill(e, v)}</span>`; }
@@ -465,7 +465,7 @@ function maxStage(n) { let k = 1; while (SIZE(k) < n) k++; return k; }   // last
 function getUnl(lv, cats) { try { return Math.max(1, +localStorage.getItem(stKey(lv, cats)) || 1); } catch (e) { return 1; } }
 function setUnl(lv, cats, k) { try { if (k > getUnl(lv, cats)) localStorage.setItem(stKey(lv, cats), k); } catch (e) {} }
 function drawStages() {
-  const rev = L === 0 || L === 5; $('stagel').classList.toggle('hide', rev); $('stages').classList.toggle('hide', rev); if (rev || !DATA.length) return;
+  const rev = L === 0 || L >= 5; $('stagel').classList.toggle('hide', rev); $('stages').classList.toggle('hide', rev); if (rev || !DATA.length) return;
   const cats = selCats(), n = poolFor(L, cats).length, mx = maxStage(n), un = Math.min(getUnl(L, cats), mx);
   ST = Math.min(Math.max(ST, 1), un); if (ST < un && !drawStages.keep) ST = un;
   $('stages').innerHTML = Array.from({ length: Math.min(mx, un + 1) }, (_, i) => i + 1).map(k => `<button data-k="${k}" aria-pressed="${k === ST}" class="${k > un ? 'lock' : ''}">${k > un ? '🔒 ' : ''}LIVELLU ${k}<span class="le">${Math.min(SIZE(k), n)} carte · cards</span></button>`).join('');
@@ -479,15 +479,19 @@ function start(same) {
   music(true);
   const names = [$('n1').value.trim() || 'Player 1', $('n2').value.trim() || 'Player 2'];
   const cats = [...$('cats').children].filter(c => c.getAttribute('aria-pressed') === 'true').map(c => c.dataset.c);
-  const pool = poolFor(L, cats), rev = L === 0 || L === 5;
+  const pool = poolFor(L, cats), rev = L === 0 || L >= 5;
   let deck = rev ? shuffle(pool) : (same && S0 && S0.set ? shuffle(S0.set) : shuffle(pool).slice(0, Math.min(SIZE(ST), pool.length)));
   if (L === 5) { const nums = DATA.map((_, i) => i).filter(i => DATA[i].cat === 'numbers' && DATA[i].imgD);
     const ord = nums.slice().sort((x, y) => (DATA[x].n || 0) - (DATA[y].n || 0));
     deck = ord.concat(shuffle(nums).map(i => i + 1000), shuffle(nums).map(i => i + 2000)); }
+  if (L === 6) { const body = BODY_ORDER.map(w => DATA.findIndex(c => c.cat === 'body' && c.arb === w)).filter(i => i >= 0);
+    deck = body.map(i => i + 3000).concat(shuffle(body).map(i => i + 3000)); }
   S = { names, deck, pool, solo: P === 1, pos: 0, turn: P === 1 ? 0 : (Math.random() < .5 ? 0 : 1), score: [0, 0], tries: 0, round: 1, flipped: false, late: false, level: L, cats, missed: [], stage: ST, set: deck.slice() };
   render(); save();
 }
 
+// Level 6 · Kurmi: the body from head to foot (same order as the KURMI page in the book)
+const BODY_ORDER = ['Krie', 'Kript', 'Bagh', 'Zinurat', 'Sit', 'Veshi', 'Hundët', 'Faqe', 'Goja', 'Dhëmbët', 'Gluh', 'Figië', 'Kraht', 'Krahu', 'Dorë', 'Glisht', 'Bark', 'Kurdhuz / Karina', 'Glu', 'Këmba', 'Zëmbër'];
 function render() {
   if (!S) return show('setup');
   if (S.pos >= S.deck.length) return finish();
@@ -499,7 +503,7 @@ function render() {
   $('gbar').style.width = pct + '%'; $('gbar').style.background = pct >= 90 ? 'var(--green)' : 'var(--red)';
   $('p2').classList.toggle('hide', !!S.solo);
   $('p1').classList.toggle('on', S.turn === 0); $('p2').classList.toggle('on', S.turn === 1);
-  $('left').textContent = (S.stage && S.level !== 0 && S.level !== 5 ? `LIVELLU ${S.stage} · ` : '') + `${S.pos + 1} / ${S.deck.length}`;
+  $('left').textContent = (S.stage && S.level !== 0 && S.level < 5 ? `LIVELLU ${S.stage} · ` : '') + `${S.pos + 1} / ${S.deck.length}`;
   $('turn').innerHTML = H('yourturn');
   $('turn').style.background = S.turn ? 'var(--p2)' : 'var(--p1)';
   $('fimg').src = stage === 1 ? a.imgD : stage === 2 ? a.imgG : a.img; $('bimg').src = a.img;
@@ -509,14 +513,14 @@ function render() {
   $('card').classList.toggle('flip', S.flipped);
   const pend = S.pending === true || S.pending === false;
   $('a1').classList.toggle('hide', S.flipped); $('a2').classList.toggle('hide', !S.flipped || pend); $('a4').classList.toggle('hide', !pend); $('a3').classList.add('hide');
-  const rev = S.level === 0 || S.level === 5;
+  const rev = S.level === 0 || S.level >= 5;
   if (rev) { $('a2').classList.add('hide'); $('a4').classList.add('hide'); $('p1').classList.add('hide'); $('p2').classList.add('hide'); } else $('p1').classList.remove('hide');
   $('sayb').classList.toggle('hide', !a.audio || !S.flipped);
-  $('a6').classList.toggle('hide', !(S.level === 5 && S.flipped && a.audio));
+  $('a6').classList.toggle('hide', !(S.level >= 5 && S.flipped && a.audio));
   $('a5').classList.toggle('hide', !rev || !S.flipped); $('prev').disabled = S.pos === 0;
   $('turn').style.visibility = rev ? 'hidden' : ''; const gl = document.querySelector('.goal'); if (gl) gl.classList.toggle('hide', rev);
   $('q').className = 'q' + (pend ? (S.pending ? ' ok' : ' say') : '');
-  $('q').innerHTML = rev ? (stage === 1 && !S.flipped ? H('nq1') : stage === 2 && !S.flipped ? H('nq2') : S.level === 5 && S.flipped && a.audio ? H('listen') : H('rev')) : !pend ? H('q') : S.pending ? H(PRAISE) : `${S.late ? H('slow') : ''}${H('say3')}<b>${esc(a.arb)}! ${esc(a.arb)}! ${esc(a.arb)}!</b>`;
+  $('q').innerHTML = rev ? (stage === 1 && !S.flipped ? H('nq1') : stage === 2 && !S.flipped ? H('nq2') : stage === 3 && !S.flipped ? H('bq') : S.level >= 5 && S.flipped && a.audio ? H('listen') : H('rev')) : !pend ? H('q') : S.pending ? H(PRAISE) : `${S.late ? H('slow') : ''}${H('say3')}<b>${esc(a.arb)}! ${esc(a.arb)}! ${esc(a.arb)}!</b>`;
   $('timer').classList.toggle('hide', S.level !== 2); $('timer').style.visibility = S.flipped ? 'hidden' : 'visible';
   if (S.level === 2 && !S.flipped) startTimer(); else stopTimer();
 }
@@ -541,10 +545,10 @@ function timeUp() {
 const AUD = new Audio();
 function playSay() { if (!S) return; const a = DATA[S.deck[S.pos] % 1000]; if (a && a.audio && !MUTE) { if (SONG) SONG.volume = 0.15; AUD.src = a.audio; AUD.currentTime = 0; AUD.play().catch(() => {}); } }
 AUD.onended = () => { if (SONG) SONG.volume = 1; };
-function selfMark(ok) { if (!S || S.level !== 5 || !S.flipped) return; S.self = S.self || {}; S.self[S.pos] = ok; ok ? soundRight() : soundWrong(); setTimeout(() => step(1), 350); }
+function selfMark(ok) { if (!S || S.level < 5 || !S.flipped) return; S.self = S.self || {}; S.self[S.pos] = ok; ok ? soundRight() : soundWrong(); setTimeout(() => step(1), 350); }
 function flip() { unlock(); if (!S || S.flipped) return; stopTimer(); S.flipped = true; render(); save(); playSay(); }
 function mark(ok) {
-  if (!S || S.level === 0 || S.level === 5 || !S.flipped || S.pending === true || S.pending === false) return;
+  if (!S || S.level === 0 || S.level >= 5 || !S.flipped || S.pending === true || S.pending === false) return;
   ok ? soundRight() : soundWrong(); ok ? party('BRAVU!!') : sadparty('ZGARRARTE!');
   S.pending = ok; render(); save();
 }
@@ -561,7 +565,7 @@ function cont() {
 }
 
 function step(dir) {
-  if (!S || (S.level !== 0 && S.level !== 5) || !S.flipped && dir > 0) return;
+  if (!S || (S.level !== 0 && S.level < 5) || !S.flipped && dir > 0) return;
   const np = S.pos + dir; if (np < 0) return;
   S.pos = np; S.flipped = false;
   $('card').style.transition = 'none'; render(); void $('card').offsetWidth; $('card').style.transition = '';
@@ -570,8 +574,8 @@ function step(dir) {
 function finish() {
   music(false);
   stopTimer(); show('end');
-  $('es1').closest('.res').classList.toggle('hide', S.level === 0 || S.level === 5);
-  if (S.level === 0 || S.level === 5) { const sv = Object.values(S.self || {}); $('winner').innerHTML = H('revdone') + (S.level === 5 && sv.length ? '<br>' + H('selfres', sv.filter(Boolean).length, sv.length) : ''); $('missed').innerHTML = ''; if ($('lvl2')) $('lvl2').classList.add('hide'); $('nextst').classList.add('hide'); $('retry').classList.add('hide'); return; }
+  $('es1').closest('.res').classList.toggle('hide', S.level === 0 || S.level >= 5);
+  if (S.level === 0 || S.level >= 5) { const sv = Object.values(S.self || {}); $('winner').innerHTML = H('revdone') + (S.level >= 5 && sv.length ? '<br>' + H('selfres', sv.filter(Boolean).length, sv.length) : ''); $('missed').innerHTML = ''; if ($('lvl2')) $('lvl2').classList.add('hide'); $('nextst').classList.add('hide'); $('retry').classList.add('hide'); return; }
   const [a, b] = S.score;
   $('es2').parentElement.classList.toggle('hide', !!S.solo);
   const pct = Math.round(100 * a / Math.max(1, S.tries));
