@@ -532,7 +532,7 @@ function timeUp() { if (!S || S.flipped) return; S.flipped = true; S.late = true
 const AUD = new Audio();
 function playSay() { if (!S) return; const a = DATA[S.deck[S.pos] % 1000]; if (a && a.audio && !MUTE) { if (SONG) SONG.volume = 0.15; AUD.src = a.audio; AUD.currentTime = 0; AUD.play().catch(() => {}); } }
 AUD.onended = () => { if (SONG) SONG.volume = 1; };
-function selfMark(ok) { if (!S || S.level !== 5 || !S.flipped) return; S.self = S.self || {}; S.self[S.pos] = ok; ok ? soundRight() : soundWrong(); setTimeout(() => step(1), 350); }
+function selfMark(ok) { if (!S || S.level !== 5 || !S.flipped) return; S.self = S.self || {}; S.self[S.pos] = ok; ok ? soundRight() : soundWrong(); if (ok) party('BRAVU!!'); setTimeout(() => step(1), 350); }
 function flip() { unlock(); if (!S || S.flipped) return; stopTimer(); S.flipped = true; render(); save(); playSay(); }
 function mark(ok) {
   if (!S || S.level === 0 || S.level === 5 || !S.flipped || S.pending === true || S.pending === false) return;
